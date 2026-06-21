@@ -1,0 +1,19 @@
+# Keil 编译产物
+Objects/
+Listings/
+DebugConfig/
+RTE/
+
+# Keil 用户/环境特定文件（含个人调试器配置、GUI 布局）
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.scvd
+
+# 编辑器 / 工具
+.vscode/
+.claude/
+
+# 日志
+*.log
+*.log.lock

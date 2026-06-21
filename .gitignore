@@ -1,0 +1,54 @@
+# Editor / local tool settings
+.vscode/
+.claude/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Backup / temporary files
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+*.log.lock
+
+# Ignore markdown files inside the two subprojects
+环境监测_ESP32/**/*.md
+环境监测_FreeRTOS/**/*.md
+
+# PlatformIO / ESP32 generated files
+**/.pio/
+**/.sconsign*.dblite
+**/compile_commands.json
+
+# Keil uVision generated folders
+**/Objects/
+**/Listings/
+**/DebugConfig/
+**/RTE/
+
+# Keil user / local debug state
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.scvd
+
+# Generic embedded build outputs
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.lnp
+*.dep
+*.iex
+*.checksum
+*.dblite

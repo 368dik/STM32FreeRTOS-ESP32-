@@ -1,0 +1,6 @@
+# PlatformIO
+.pio/
+
+# 编辑器 / 工具
+.vscode/
+.claude/

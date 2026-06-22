@@ -5,8 +5,8 @@
 
 #define MQ135_ADC_MAX_VALUE              4095.0f
 #define MQ135_VREF                       3.3f
-#define MQ135_DEFAULT_BASELINE_AQI       150.0f
-#define MQ135_ALARM_MARGIN_AQI           300.0f
+#define MQ135_DEFAULT_BASELINE_AQI       10.0f
+#define MQ135_ALARM_MARGIN_AQI           5.0f
 #define MQ135_DEFAULT_LOAD_RES_KOHM      10.0f
 #define MQ135_CALIBRATION_HOLD_MS        5000U
 
